@@ -10,12 +10,12 @@
     "tech": 3.44,
     "business": 3.48,
     "influence": 2.65,
-    "techPercentile": 81.3,
+    "techPercentile": 81.4,
     "breakdown": [
       {
         "key": "github",
-        "score": 3.38,
-        "percentile": 78.2
+        "score": 3.39,
+        "percentile": 78.4
       },
       {
         "key": "articles",
@@ -29,8 +29,8 @@
       },
       {
         "key": "skill tags",
-        "score": 4.04,
-        "percentile": 98.2
+        "score": 4.03,
+        "percentile": 98.1
       }
     ]
   },
@@ -314,6 +314,13 @@
       "description": "Re:Buji (Re:無事) is a self-hosted earthquake safety-confirmation app: staff reply to an email to report that they are safe. Unofficial; uses JMA disaster information XML."
     },
     {
+      "name": "shimomo/security-news",
+      "url": "https://github.com/shimomo/security-news",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "国内のセキュリティニュースの見出しとリンクを集めて一覧表示"
+    },
+    {
       "name": "shimomo/ses-filter",
       "url": "https://github.com/shimomo/ses-filter",
       "language": "TypeScript",
@@ -346,19 +353,19 @@
   "languages": [
     {
       "name": "PHP",
-      "bytes": 5973127
+      "bytes": 6173266
     },
     {
       "name": "TypeScript",
       "bytes": 613815
     },
     {
-      "name": "Blade",
-      "bytes": 165080
+      "name": "JavaScript",
+      "bytes": 200518
     },
     {
-      "name": "JavaScript",
-      "bytes": 154154
+      "name": "Blade",
+      "bytes": 165080
     },
     {
       "name": "Python",
@@ -366,23 +373,23 @@
     },
     {
       "name": "Shell",
-      "bytes": 74316
+      "bytes": 74703
     },
     {
       "name": "HTML",
-      "bytes": 69047
+      "bytes": 71638
     },
     {
       "name": "PowerShell",
       "bytes": 50844
     },
     {
-      "name": "Ruby",
-      "bytes": 32667
+      "name": "CSS",
+      "bytes": 38871
     },
     {
-      "name": "CSS",
-      "bytes": 24235
+      "name": "Ruby",
+      "bytes": 32667
     },
     {
       "name": "Sass",
@@ -884,6 +891,36 @@
     }
   ],
   "activities": [
+    {
+      "date": "2026-11-18",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "keirin-platform/keirin-platform",
+      "url": "https://github.com/keirin-platform/keirin-platform/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "keirin-platform/keirin-research",
+      "url": "https://github.com/keirin-platform/keirin-research/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "shimomo/security-news",
+      "url": "https://github.com/shimomo/security-news",
+      "type": "github"
+    },
+    {
+      "date": "2026-11-14",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
     {
       "date": "2026-11-12",
       "title": "keirin-platform/keirin-platform",
@@ -1498,7 +1535,7 @@
     }
   ],
   "counts": {
-    "publicRepos": 40,
+    "publicRepos": 41,
     "stars": 43,
     "followers": 12
   }
