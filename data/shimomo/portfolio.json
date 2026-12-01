@@ -10,12 +10,12 @@
     "tech": 3.44,
     "business": 3.48,
     "influence": 2.65,
-    "techPercentile": 81.4,
+    "techPercentile": 81.5,
     "breakdown": [
       {
         "key": "github",
         "score": 3.39,
-        "percentile": 78.4
+        "percentile": 78.8
       },
       {
         "key": "articles",
@@ -29,8 +29,8 @@
       },
       {
         "key": "skill tags",
-        "score": 4.03,
-        "percentile": 98.1
+        "score": 4.01,
+        "percentile": 97.9
       }
     ]
   },
@@ -111,6 +111,13 @@
   ],
   "repos": [
     {
+      "name": "boatraceopenapi/api",
+      "url": "https://github.com/boatraceopenapi/api",
+      "language": "PHP",
+      "stars": 11,
+      "description": "A project for publishing a boatrace API with GitHub Actions and GitHub Pages. / GitHub Actions と GitHub Pages を利用してボートレース（競艇）の API を公開するプロジェクト"
+    },
+    {
       "name": "boatraceopenapi/results",
       "url": "https://github.com/boatraceopenapi/results",
       "language": "PHP",
@@ -132,17 +139,10 @@
       "description": "Stripe and ngrok synchronization command"
     },
     {
-      "name": "boatraceopenapi/api",
-      "url": "https://github.com/boatraceopenapi/api",
-      "language": "PHP",
-      "stars": 7,
-      "description": "A project for publishing a boatrace API with GitHub Actions and GitHub Pages. / GitHub Actions と GitHub Pages を利用してボートレース（競艇）の API を公開するプロジェクト"
-    },
-    {
       "name": "boatracevibeproject/scraper",
       "url": "https://github.com/boatracevibeproject/scraper",
       "language": "PHP",
-      "stars": 3,
+      "stars": 4,
       "description": "BVP Scraper：公式サイトから出走表・直前情報・オッズ・結果を取得する PHP ライブラリ | Scrapes programs, previews, odds and results from boatrace.jp"
     },
     {
@@ -165,6 +165,13 @@
       "language": "Python",
       "stars": 1,
       "description": "東京スポーツのオートレース情報をスクレイピングするためのライブラリ"
+    },
+    {
+      "name": "shimomo/boatrace-replay-links",
+      "url": "https://github.com/shimomo/boatrace-replay-links",
+      "language": "JavaScript",
+      "stars": 1,
+      "description": "日付・場・レース番号から BOATCAST のレースリプレイ（2020-01-01 以降）へのリンクを作る静的ページ"
     },
     {
       "name": "boatracevibeproject/scraper-stadiums",
@@ -207,13 +214,6 @@
       "language": "PHP",
       "stars": 0,
       "description": "オートレースの最新記事を AUTORACE.JP・日刊スポーツ・レース場公式サイト・YouTube のフィードと API から集める PHP ライブラリ / Collects the latest AutoRace news from official feeds and APIs"
-    },
-    {
-      "name": "shimomo/boatrace-replay-links",
-      "url": "https://github.com/shimomo/boatrace-replay-links",
-      "language": "JavaScript",
-      "stars": 0,
-      "description": "日付・場・レース番号から BOATCAST のレースリプレイ（2020-01-01 以降）へのリンクを作る静的ページ"
     },
     {
       "name": "shimomo/funaken-lab",
@@ -328,13 +328,6 @@
       "description": "エンジニア求人サイトの検索結果で、SES・派遣の求人を理由つきで畳む Chrome 拡張機能"
     },
     {
-      "name": "shimomo/shimomo",
-      "url": "https://github.com/shimomo/shimomo",
-      "language": "Python",
-      "stars": 0,
-      "description": "shimomo's portfolio"
-    },
-    {
       "name": "shimomo/tech-trends",
       "url": "https://github.com/shimomo/tech-trends",
       "language": "TypeScript",
@@ -353,15 +346,19 @@
   "languages": [
     {
       "name": "PHP",
-      "bytes": 6173266
+      "bytes": 6784673
     },
     {
       "name": "TypeScript",
-      "bytes": 613815
+      "bytes": 623202
+    },
+    {
+      "name": "Shell",
+      "bytes": 216825
     },
     {
       "name": "JavaScript",
-      "bytes": 200518
+      "bytes": 211041
     },
     {
       "name": "Blade",
@@ -369,23 +366,19 @@
     },
     {
       "name": "Python",
-      "bytes": 78341
-    },
-    {
-      "name": "Shell",
-      "bytes": 74703
-    },
-    {
-      "name": "HTML",
-      "bytes": 71638
+      "bytes": 114311
     },
     {
       "name": "PowerShell",
-      "bytes": 50844
+      "bytes": 76266
+    },
+    {
+      "name": "HTML",
+      "bytes": 71859
     },
     {
       "name": "CSS",
-      "bytes": 38871
+      "bytes": 40301
     },
     {
       "name": "Ruby",
@@ -400,12 +393,12 @@
       "bytes": 8295
     },
     {
-      "name": "SCSS",
-      "bytes": 5587
+      "name": "dockerfile",
+      "bytes": 6512
     },
     {
-      "name": "dockerfile",
-      "bytes": 4085
+      "name": "SCSS",
+      "bytes": 5587
     },
     {
       "name": "Vue.js",
@@ -514,10 +507,6 @@
       "level": 6
     },
     {
-      "name": "trimmer",
-      "level": 6
-    },
-    {
       "name": "パッケージ",
       "level": 6
     },
@@ -570,6 +559,10 @@
       "level": 5
     },
     {
+      "name": "packages",
+      "level": 5
+    },
+    {
       "name": "prefecture",
       "level": 5
     },
@@ -586,11 +579,11 @@
       "level": 5
     },
     {
-      "name": "scrapes",
+      "name": "stadium",
       "level": 5
     },
     {
-      "name": "stadium",
+      "name": "trimmer",
       "level": 5
     },
     {
@@ -618,10 +611,6 @@
       "level": 5
     },
     {
-      "name": "選手",
-      "level": 5
-    },
-    {
       "name": "Ames",
       "level": 4
     },
@@ -630,11 +619,11 @@
       "level": 4
     },
     {
-      "name": "Data",
+      "name": "Developing",
       "level": 4
     },
     {
-      "name": "Developing",
+      "name": "Disaster",
       "level": 4
     },
     {
@@ -642,11 +631,23 @@
       "level": 4
     },
     {
-      "name": "Ninja",
+      "name": "Purchasing",
       "level": 4
     },
     {
-      "name": "Purchasing",
+      "name": "Reply",
+      "level": 4
+    },
+    {
+      "name": "Safety",
+      "level": 4
+    },
+    {
+      "name": "Shell",
+      "level": 4
+    },
+    {
+      "name": "Staff",
       "level": 4
     },
     {
@@ -654,7 +655,15 @@
       "level": 4
     },
     {
+      "name": "Unofficial",
+      "level": 4
+    },
+    {
       "name": "Webアプリケーション",
+      "level": 4
+    },
+    {
+      "name": "XML",
       "level": 4
     },
     {
@@ -662,7 +671,15 @@
       "level": 4
     },
     {
+      "name": "app",
+      "level": 4
+    },
+    {
       "name": "arrays",
+      "level": 4
+    },
+    {
+      "name": "confirmation",
       "level": 4
     },
     {
@@ -674,11 +691,31 @@
       "level": 4
     },
     {
-      "name": "female",
+      "name": "earthquake",
+      "level": 4
+    },
+    {
+      "name": "email",
+      "level": 4
+    },
+    {
+      "name": "hosted",
+      "level": 4
+    },
+    {
+      "name": "information",
+      "level": 4
+    },
+    {
+      "name": "jma",
       "level": 4
     },
     {
       "name": "keirin",
+      "level": 4
+    },
+    {
+      "name": "monorepo",
       "level": 4
     },
     {
@@ -698,15 +735,11 @@
       "level": 4
     },
     {
-      "name": "packages",
-      "level": 4
-    },
-    {
       "name": "platform",
       "level": 4
     },
     {
-      "name": "racer",
+      "name": "re:",
       "level": 4
     },
     {
@@ -715,6 +748,22 @@
     },
     {
       "name": "region",
+      "level": 4
+    },
+    {
+      "name": "report",
+      "level": 4
+    },
+    {
+      "name": "safe",
+      "level": 4
+    },
+    {
+      "name": "scrapes",
+      "level": 4
+    },
+    {
+      "name": "self",
       "level": 4
     },
     {
@@ -727,6 +776,10 @@
     },
     {
       "name": "tickets",
+      "level": 4
+    },
+    {
+      "name": "uses",
       "level": 4
     },
     {
@@ -746,11 +799,15 @@
       "level": 4
     },
     {
-      "name": "データベース",
+      "name": "モチベーション",
       "level": 4
     },
     {
-      "name": "モチベーション",
+      "name": "モノ",
+      "level": 4
+    },
+    {
+      "name": "レポ",
       "level": 4
     },
     {
@@ -779,14 +836,6 @@
     },
     {
       "name": "天候",
-      "level": 4
-    },
-    {
-      "name": "女子",
-      "level": 4
-    },
-    {
-      "name": "帝国",
       "level": 4
     },
     {
@@ -826,12 +875,20 @@
       "level": 4
     },
     {
+      "name": "選手",
+      "level": 4
+    },
+    {
       "name": "都道府県",
       "level": 4
     },
     {
       "name": "階層",
       "level": 4
+    },
+    {
+      "name": "JavaScript",
+      "level": 3
     },
     {
       "name": "Tokyo",
@@ -854,15 +911,15 @@
       "level": 3
     },
     {
-      "name": "JavaScript",
-      "level": 2
-    },
-    {
       "name": "AI",
       "level": 1
     },
     {
-      "name": "Shell",
+      "name": "CSS",
+      "level": 1
+    },
+    {
+      "name": "dockerfile",
       "level": 1
     },
     {
@@ -891,6 +948,54 @@
     }
   ],
   "activities": [
+    {
+      "date": "2026-11-25",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "shimomo/jmaxml-php",
+      "url": "https://github.com/shimomo/jmaxml-php/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
     {
       "date": "2026-11-18",
       "title": "shimomo/re-buji",
@@ -1258,12 +1363,6 @@
       "type": "github_pr"
     },
     {
-      "date": "2026-10-18",
-      "title": "shimomo/shimomo",
-      "url": "https://github.com/shimomo/shimomo",
-      "type": "github"
-    },
-    {
       "date": "2026-10-17",
       "title": "求人サイトの SES・派遣の求人は、どこまで見分けられるのか — Chrome 拡張機能を作って測ってみた",
       "url": "https://zenn.dev/shimomo/articles/9f66a551c41f1a",
@@ -1536,7 +1635,7 @@
   ],
   "counts": {
     "publicRepos": 41,
-    "stars": 43,
+    "stars": 49,
     "followers": 12
   }
 }
