@@ -949,6 +949,30 @@
   ],
   "activities": [
     {
+      "date": "2026-12-01",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
       "date": "2026-11-25",
       "title": "shimomo/re-buji",
       "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
