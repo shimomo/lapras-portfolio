@@ -113,4 +113,4 @@ npm run build            # config.json の ID で dist/ を生成
 
 ## ライセンス
 
-LAPRAS Portfolio は [MIT license](LICENSE) の元で公開されています。
+LAPRAS Portfolio は [MIT license](LICENSE) の下で公開されています。
