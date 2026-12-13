@@ -10,12 +10,12 @@
     "tech": 3.44,
     "business": 3.48,
     "influence": 2.65,
-    "techPercentile": 81.5,
+    "techPercentile": 81.6,
     "breakdown": [
       {
         "key": "github",
-        "score": 3.39,
-        "percentile": 78.8
+        "score": 3.4,
+        "percentile": 78.9
       },
       {
         "key": "articles",
@@ -29,7 +29,7 @@
       },
       {
         "key": "skill tags",
-        "score": 4.01,
+        "score": 4,
         "percentile": 97.9
       }
     ]
@@ -891,24 +891,24 @@
       "level": 3
     },
     {
-      "name": "Tokyo",
+      "name": "津",
       "level": 3
+    },
+    {
+      "name": "Tokyo",
+      "level": 2
     },
     {
       "name": "sports",
-      "level": 3
+      "level": 2
     },
     {
       "name": "オートレース",
-      "level": 3
+      "level": 2
     },
     {
       "name": "スクレイピング",
-      "level": 3
-    },
-    {
-      "name": "津",
-      "level": 3
+      "level": 2
     },
     {
       "name": "AI",
