@@ -949,6 +949,102 @@
   ],
   "activities": [
     {
+      "date": "2026-12-13",
+      "title": "boatracevibeproject/scraper-stadiums",
+      "url": "https://github.com/boatracevibeproject/scraper-stadiums/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "shimomo/boatrace-motivation-viz",
+      "url": "https://github.com/shimomo/boatrace-motivation-viz/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "shimomo/winticket-keirin-columns",
+      "url": "https://github.com/shimomo/winticket-keirin-columns/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "shimomo/ses-filter",
+      "url": "https://github.com/shimomo/ses-filter/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "shimomo/quadview-presets",
+      "url": "https://github.com/shimomo/quadview-presets/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "shimomo/quadview",
+      "url": "https://github.com/shimomo/quadview/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "shimomo/lapras-portfolio",
+      "url": "https://github.com/shimomo/lapras-portfolio/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "shimomo/funaken-lab",
+      "url": "https://github.com/shimomo/funaken-lab/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "shimomo/boatrace-replay-links",
+      "url": "https://github.com/shimomo/boatrace-replay-links/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "shimomo/boatrace-motivation-viz",
+      "url": "https://github.com/shimomo/boatrace-motivation-viz/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "shimomo/tenjisagi",
+      "url": "https://github.com/shimomo/tenjisagi/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "boatraceopenapi/previews",
+      "url": "https://github.com/boatraceopenapi/previews/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "boatraceopenapi/programs",
+      "url": "https://github.com/boatraceopenapi/programs/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "boatraceopenapi/results",
+      "url": "https://github.com/boatraceopenapi/results/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
       "date": "2026-12-04",
       "title": "shimomo/re-buji",
       "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
