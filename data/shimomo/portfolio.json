@@ -7,7 +7,7 @@
   "location": "Japan",
   "avatar": "avatar.jpg",
   "scores": {
-    "tech": 3.44,
+    "tech": 3.45,
     "business": 3.48,
     "influence": 2.65,
     "techPercentile": 81.6,
@@ -29,8 +29,8 @@
       },
       {
         "key": "skill tags",
-        "score": 4,
-        "percentile": 97.9
+        "score": 4.02,
+        "percentile": 98
       }
     ]
   },
@@ -165,6 +165,13 @@
       "language": "Python",
       "stars": 1,
       "description": "東京スポーツのオートレース情報をスクレイピングするためのライブラリ"
+    },
+    {
+      "name": "boatraceopenapi/api-archive",
+      "url": "https://github.com/boatraceopenapi/api-archive",
+      "language": "",
+      "stars": 1,
+      "description": ""
     },
     {
       "name": "shimomo/boatrace-replay-links",
@@ -333,6 +340,13 @@
       "language": "TypeScript",
       "stars": 0,
       "description": "Daily Web/AI tech trends from GitHub Trending and Zenn"
+    },
+    {
+      "name": "shimomo/winticket-keirin-columns",
+      "url": "https://github.com/shimomo/winticket-keirin-columns",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "ウィンチケット競輪の出走表で列の並び替え・非表示ができる Chrome 拡張機能（非公式）"
     }
   ],
   "events": [
@@ -346,7 +360,7 @@
   "languages": [
     {
       "name": "PHP",
-      "bytes": 6784673
+      "bytes": 6841082
     },
     {
       "name": "TypeScript",
@@ -378,7 +392,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 40301
+      "bytes": 40357
     },
     {
       "name": "Ruby",
@@ -467,6 +481,10 @@
       "level": 7
     },
     {
+      "name": "archived",
+      "level": 7
+    },
+    {
       "name": "component",
       "level": 7
     },
@@ -496,14 +514,6 @@
     },
     {
       "name": "Tamagawa",
-      "level": 6
-    },
-    {
-      "name": "archived",
-      "level": 6
-    },
-    {
-      "name": "library",
       "level": 6
     },
     {
@@ -544,6 +554,10 @@
     },
     {
       "name": "core",
+      "level": 5
+    },
+    {
+      "name": "library",
       "level": 5
     },
     {
@@ -591,6 +605,10 @@
       "level": 5
     },
     {
+      "name": "アーカイブ",
+      "level": 5
+    },
+    {
       "name": "バックエンドエンジニア",
       "level": 5
     },
@@ -609,14 +627,6 @@
     {
       "name": "番号",
       "level": 5
-    },
-    {
-      "name": "Ames",
-      "level": 4
-    },
-    {
-      "name": "Codes",
-      "level": 4
     },
     {
       "name": "Developing",
@@ -667,10 +677,6 @@
       "level": 4
     },
     {
-      "name": "and n",
-      "level": 4
-    },
-    {
       "name": "app",
       "level": 4
     },
@@ -680,10 +686,6 @@
     },
     {
       "name": "confirmation",
-      "level": 4
-    },
-    {
-      "name": "converting",
       "level": 4
     },
     {
@@ -784,10 +786,6 @@
     },
     {
       "name": "かな",
-      "level": 4
-    },
-    {
-      "name": "アーカイブ",
       "level": 4
     },
     {
@@ -1340,6 +1338,12 @@
     },
     {
       "date": "2026-10-31",
+      "title": "shimomo/winticket-keirin-columns",
+      "url": "https://github.com/shimomo/winticket-keirin-columns",
+      "type": "github"
+    },
+    {
+      "date": "2026-10-31",
       "title": "keirin-platform/keirin-platform",
       "url": "https://github.com/keirin-platform/keirin-platform/pulls?q=is:pr+author:shimomo",
       "type": "github_pr"
@@ -1779,7 +1783,7 @@
   ],
   "counts": {
     "publicRepos": 41,
-    "stars": 49,
+    "stars": 50,
     "followers": 12
   }
 }
