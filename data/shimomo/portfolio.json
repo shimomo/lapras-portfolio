@@ -947,6 +947,72 @@
   ],
   "activities": [
     {
+      "date": "2026-12-19",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "boatracevibeproject/scraper",
+      "url": "https://github.com/boatracevibeproject/scraper/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "boatracevibeproject/trimmer",
+      "url": "https://github.com/boatracevibeproject/trimmer/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "boatracevibeproject/stadium",
+      "url": "https://github.com/boatracevibeproject/stadium/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "boatracevibeproject/prefecture",
+      "url": "https://github.com/boatracevibeproject/prefecture/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "shimomo/tenjisagi",
+      "url": "https://github.com/shimomo/tenjisagi/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "keirin-platform/keirin-platform",
+      "url": "https://github.com/keirin-platform/keirin-platform/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "boatracevibeproject/scraper",
+      "url": "https://github.com/boatracevibeproject/scraper/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "boatraceopenapi/previews",
+      "url": "https://github.com/boatraceopenapi/previews/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "boatraceopenapi/programs",
+      "url": "https://github.com/boatraceopenapi/programs/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "boatraceopenapi/results",
+      "url": "https://github.com/boatraceopenapi/results/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
       "date": "2026-12-13",
       "title": "boatracevibeproject/scraper-stadiums",
       "url": "https://github.com/boatracevibeproject/scraper-stadiums/pulls?q=is:pr+author:shimomo",
