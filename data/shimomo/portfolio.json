@@ -10,12 +10,12 @@
     "tech": 3.45,
     "business": 3.48,
     "influence": 2.65,
-    "techPercentile": 81.6,
+    "techPercentile": 81.8,
     "breakdown": [
       {
         "key": "github",
         "score": 3.4,
-        "percentile": 78.9
+        "percentile": 79.4
       },
       {
         "key": "articles",
