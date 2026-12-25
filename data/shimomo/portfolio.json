@@ -947,6 +947,18 @@
   ],
   "activities": [
     {
+      "date": "2026-12-22",
+      "title": "shimomo/re-buji",
+      "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "shimomo/jmaxml-php",
+      "url": "https://github.com/shimomo/jmaxml-php/pulls?q=is:pr+author:shimomo",
+      "type": "github_pr"
+    },
+    {
       "date": "2026-12-19",
       "title": "shimomo/re-buji",
       "url": "https://github.com/shimomo/re-buji/pulls?q=is:pr+author:shimomo",
