@@ -7,20 +7,20 @@
   "location": "Japan",
   "avatar": "avatar.jpg",
   "scores": {
-    "tech": 3.45,
+    "tech": 3.47,
     "business": 3.48,
     "influence": 2.65,
-    "techPercentile": 81.8,
+    "techPercentile": 82.8,
     "breakdown": [
       {
         "key": "github",
         "score": 3.4,
-        "percentile": 79.4
+        "percentile": 79.3
       },
       {
         "key": "articles",
-        "score": 3.32,
-        "percentile": 74.4
+        "score": 3.41,
+        "percentile": 79.6
       },
       {
         "key": "events",
@@ -29,8 +29,8 @@
       },
       {
         "key": "skill tags",
-        "score": 4.02,
-        "percentile": 98
+        "score": 3.99,
+        "percentile": 97.8
       }
     ]
   },
@@ -171,7 +171,14 @@
       "url": "https://github.com/boatraceopenapi/api-archive",
       "language": "",
       "stars": 1,
-      "description": ""
+      "description": "A monthly-synced archive of Boatrace Open API / Boatrace Open API の月次同期アーカイブ"
+    },
+    {
+      "name": "shimomo/boatrace",
+      "url": "https://github.com/shimomo/boatrace",
+      "language": "Rust",
+      "stars": 1,
+      "description": "ボートレース（競艇）のデータ取得ライブラリ群（crates.io の boatrace・boatrace-*）を開発するモノレポ / Monorepo for the boatrace Rust crates"
     },
     {
       "name": "shimomo/boatrace-replay-links",
@@ -360,19 +367,23 @@
   "languages": [
     {
       "name": "PHP",
-      "bytes": 6841082
+      "bytes": 7102734
     },
     {
       "name": "TypeScript",
       "bytes": 623202
     },
     {
+      "name": "Rust",
+      "bytes": 374521
+    },
+    {
       "name": "Shell",
-      "bytes": 216825
+      "bytes": 217121
     },
     {
       "name": "JavaScript",
-      "bytes": 211041
+      "bytes": 211172
     },
     {
       "name": "Blade",
@@ -392,7 +403,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 40357
+      "bytes": 40539
     },
     {
       "name": "Ruby",
@@ -517,6 +528,10 @@
       "level": 6
     },
     {
+      "name": "TypeScript",
+      "level": 6
+    },
+    {
       "name": "パッケージ",
       "level": 6
     },
@@ -538,10 +553,6 @@
     },
     {
       "name": "Python",
-      "level": 5
-    },
-    {
-      "name": "TypeScript",
       "level": 5
     },
     {
@@ -889,10 +900,6 @@
       "level": 3
     },
     {
-      "name": "津",
-      "level": 3
-    },
-    {
       "name": "Tokyo",
       "level": 2
     },
@@ -906,6 +913,10 @@
     },
     {
       "name": "スクレイピング",
+      "level": 2
+    },
+    {
+      "name": "津",
       "level": 2
     },
     {
@@ -957,6 +968,12 @@
       "title": "shimomo/jmaxml-php",
       "url": "https://github.com/shimomo/jmaxml-php/pulls?q=is:pr+author:shimomo",
       "type": "github_pr"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "shimomo/boatrace",
+      "url": "https://github.com/shimomo/boatrace",
+      "type": "github"
     },
     {
       "date": "2026-12-19",
@@ -1860,8 +1877,8 @@
     }
   ],
   "counts": {
-    "publicRepos": 41,
-    "stars": 50,
+    "publicRepos": 42,
+    "stars": 51,
     "followers": 12
   }
 }
